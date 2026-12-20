@@ -1,0 +1,207 @@
+test_failed_apply_rollback (test_ruyt.Tests.test_failed_apply_rollback) ... DETAIL: simulated reload failure
+Apply not confirmed. Backup is at /workspace/scratch/6464b966b233/ruyt-final/tmptcas5lzf/backup.json. Checking whether a safe rollback is possible...
+Rollback applied.
+ok
+test_group_scope_and_runtime (test_ruyt.Tests.test_group_scope_and_runtime) ... ok
+test_pg_dedicated_node (test_ruyt.Tests.test_pg_dedicated_node) ... ok
+test_sqlite_compare_and_swap (test_ruyt.Tests.test_sqlite_compare_and_swap) ... ok
+test_two_terminals (test_ruyt.Tests.test_two_terminals) ... ok
+test_bundle (test_pg_mass.TestMass.test_bundle) ... ok
+test_group_excludes_russia_and_pilot (test_pg_mass.TestMass.test_group_excludes_russia_and_pilot) ... ok
+test_local_selection (test_pg_mass.TestMass.test_local_selection) ... ok
+test_multi_version_waves (test_pg_mass.TestMass.test_multi_version_waves) ... ok
+test_no_shared_config_mutation (test_pg_mass.TestMass.test_no_shared_config_mutation) ... ok
+test_skip_unsupported (test_pg_mass.TestMass.test_skip_unsupported) ... ok
+test_source_not_found_or_ambiguous (test_pg_mass.TestMass.test_source_not_found_or_ambiguous) ... ok
+test_staged_batch_end_to_end_mock (test_pg_mass.TestMass.test_staged_batch_end_to_end_mock) ... 
+RUSSIA TERMINAL
+ RU-YT / WireGuard selective tunnel v2.1 RC [DEMO: NO REAL VPN]
+
+1) Run on Russia server
+2) Run on destination server
+3) Delete service / revoke peer
+4) Status
+0) Exit
+Select: 
+=== RUN ON RUSSIA SERVER ===
+1) Add destination / generate code
+2) List destinations / status
+3) Delete one destination
+4) Remove whole Russia service
+5) Upgrade existing WireGuard MTU
+6) PasarGuard Mass Connect (Russia)
+7) Show saved single destination code
+8) Forget saved single destination code
+0) Back
+Select: Auto detected Russia endpoint: 203.0.113.10:51820/UDP
+Russia WireGuard initialized. (SIMULATED)
+Auto-assigned peer: destination-001; actual public endpoint shown after handshake.
+Peer added: destination-001 | - | 10.203.197.2
+Connection code (secret, use for only one destination):
+ruyt2.[DEMO_CODE_REDACTED]
+
+=== RUN ON RUSSIA SERVER ===
+1) Add destination / generate code
+2) List destinations / status
+3) Delete one destination
+4) Remove whole Russia service
+5) Upgrade existing WireGuard MTU
+6) PasarGuard Mass Connect (Russia)
+7) Show saved single destination code
+8) Forget saved single destination code
+0) Back
+Select: 
+1) Run on Russia server
+2) Run on destination server
+3) Delete service / revoke peer
+4) Status
+0) Exit
+Select: 
+
+DESTINATION TERMINAL
+ RU-YT / WireGuard selective tunnel v2.1 RC [DEMO: NO REAL VPN]
+
+1) Run on Russia server
+2) Run on destination server
+3) Delete service / revoke peer
+4) Status
+0) Exit
+Select: 
+=== RUN ON DESTINATION SERVER ===
+1) Import connection code / configure Xray
+2) List local integrations
+3) Delete service / remove integration
+4) Upgrade existing integration / categories
+5) PasarGuard Mass Connect (panel)
+0) Back
+Select: Paste connection code: Destination: 94ddd5429956 | 198.51.100.11
+Demo local Xray JSON path: Plan: append WireGuard outbound ruyt-ed4bd85399f5175d; route YouTube, ads and speedtest categories; keep existing default outbound.
+Existing earlier matching rules can take precedence. Inbound sniffing must expose domain names. Shared core configs must not be used by multiple physical nodes with this same key.
+Save and apply panel configuration? This may briefly reconnect clients. (y/N): Destination configured: destination-001 | 10.203.197.2 | backup: backup-ed4bd85399f5175d-1797770450377099770.json
+Verify YouTube playback and WireGuard handshake on Russia. The new rule matches only configured categories; earlier rules may take precedence.
+
+=== RUN ON DESTINATION SERVER ===
+1) Import connection code / configure Xray
+2) List local integrations
+3) Delete service / remove integration
+4) Upgrade existing integration / categories
+5) PasarGuard Mass Connect (panel)
+0) Back
+Select: 1. destination-001 | Xray JSON file | /workspace/scratch/6464b966b233/ruyt-final/tmpxeflmp39/panel.json | 10.203.197.2 | ruyt-ed4bd85399f5175d
+
+=== RUN ON DESTINATION SERVER ===
+1) Import connection code / configure Xray
+2) List local integrations
+3) Delete service / remove integration
+4) Upgrade existing integration / categories
+5) PasarGuard Mass Connect (panel)
+0) Back
+Select: 
+1) Run on Russia server
+2) Run on destination server
+3) Delete service / revoke peer
+4) Status
+0) Exit
+Select: 
+
+10 PEERS
+ RU-YT / WireGuard selective tunnel v2.1 RC [DEMO: NO REAL VPN]
+
+1) Run on Russia server
+2) Run on destination server
+3) Delete service / revoke peer
+4) Status
+0) Exit
+Select: 
+=== RUN ON RUSSIA SERVER ===
+1) Add destination / generate code
+2) List destinations / status
+3) Delete one destination
+4) Remove whole Russia service
+5) Upgrade existing WireGuard MTU
+6) PasarGuard Mass Connect (Russia)
+7) Show saved single destination code
+8) Forget saved single destination code
+0) Back
+Select: Russia endpoint: 203.0.113.10:51820 | peers: 10
+1. destination-001 | public: - | WG: 10.203.197.2 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+2. destination-002 | public: - | WG: 10.203.197.3 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+3. destination-003 | public: - | WG: 10.203.197.4 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+4. destination-004 | public: - | WG: 10.203.197.5 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+5. destination-005 | public: - | WG: 10.203.197.6 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+6. destination-006 | public: - | WG: 10.203.197.7 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+7. destination-007 | public: - | WG: 10.203.197.8 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+8. destination-008 | public: - | WG: 10.203.197.9 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+9. destination-009 | public: - | WG: 10.203.197.10 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+10. destination-010 | public: - | WG: 10.203.197.11 | endpoint: - | demo / no handshake | RX 0.00 MiB TX 0.00 MiB
+
+=== RUN ON RUSSIA SERVER ===
+1) Add destination / generate code
+2) List destinations / status
+3) Delete one destination
+4) Remove whole Russia service
+5) Upgrade existing WireGuard MTU
+6) PasarGuard Mass Connect (Russia)
+7) Show saved single destination code
+8) Forget saved single destination code
+0) Back
+Select: 
+1) Run on Russia server
+2) Run on destination server
+3) Delete service / revoke peer
+4) Status
+0) Exit
+Select: 
+Stage 1: node-10 | Xray 26.10.21
+Stage 1: node-11 | Xray 26.10.31
+Stage 1: node-12 | Xray 26.3.27
+Stage 1: node-18 | Xray 26.3.27
+Stage 2 (after real verification): node-13 | Xray 26.10.31
+Stage 2 (after real verification): node-14 | Xray 26.10.31
+Stage 2 (after real verification): node-15 | Xray 26.10.31
+Stage 2 (after real verification): node-16 | Xray 26.10.21
+Stage 2 (after real verification): node-17 | Xray 26.10.31
+Stage 2 (after real verification): node-19 | Xray 26.10.31
+Skip: local (pilot already configured)
+Skip: ru (Russia exit)
+Stage 1 includes one representative per previously untested Xray version. Panel restarts; test actual playback on EVERY Stage 1 Node.
+Test every Stage 1 Node. When confirmed, select Confirm stage 1 / apply remaining. Do not generate another group code.
+Verify actual traffic: node-10 | Xray 26.10.21
+Verify actual traffic: node-11 | Xray 26.10.31
+Verify actual traffic: node-12 | Xray 26.3.27
+Verify actual traffic: node-18 | Xray 26.3.27
+Remaining target: node-13
+Remaining target: node-14
+Remaining target: node-15
+Remaining target: node-16
+Remaining target: node-17
+Remaining target: node-19
+Test actual traffic individually on every remaining Node.
+Batch assignments completed. Original Core and Russia Node were never edited.
+Check local
+Check node-10
+Check node-11
+Check node-12
+Check node-18
+Check node-13
+Check node-14
+Check node-15
+Check node-16
+Check node-17
+Check node-19
+All managed Nodes verified by operator.
+ok
+test_transaction_refusal (test_pg_mass.TestMass.test_transaction_refusal) ... Apply not confirmed: test write refusal
+Original Core assignments restored. Managed clone(s) removed.
+ok
+test_transaction_rollback_after_reload_failure (test_pg_mass.TestMass.test_transaction_rollback_after_reload_failure) ... Apply not confirmed: test reload refusal
+Original Core assignments restored. Managed clone(s) removed.
+ok
+test_user_inventory_all_11 (test_pg_mass.TestMass.test_user_inventory_all_11) ... ok
+test_xray_stdin_validation (test_pg_mass.TestMass.test_xray_stdin_validation) ... Xray standalone test exit code: 1
+ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.419s
+
+OK
